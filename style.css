@@ -1,0 +1,370 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f5f5f5;
+}
+
+header{
+    background:#0B3D91;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+section{
+    text-align:center;
+    margin-top:80px;
+}
+
+button{
+    background:#E63946;
+    color:white;
+    padding:15px 35px;
+    border:none;
+    border-radius:8px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#c62828;
+}
+
+hero {
+    background-image: url("image/house2.jpeg");
+    background-size: cover;
+    background-position: center;
+    min-height: 500px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+}
+
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+                      url("image/house2.jpeg");
+    background-size: cover;
+    background-position: center;
+    min-height: 500px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+}
+
+.application {
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 30px;
+}
+
+.application h2 {
+    text-align: center;
+    color: #0b3d91;
+}
+
+.application > p {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.application form {
+    display: flex;
+    flex-direction: column;
+}
+
+.application label {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.application input,
+.application select,
+.application textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.fee {
+    margin-top: 25px;
+    padding: 20px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.fee h3 {
+    color: #0b3d91;
+}
+
+.checkbox {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.submit-button,
+.apply-button {
+    display: inline-block;
+    background: #e63946;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+}
+
+.submit-button {
+    margin-top: 25px;
+}
+
+.submit-button:hover,
+.apply-button:hover {
+    background: #c62828;
+}
+
+.apply-btn {
+    display: inline-block;
+    background: #E63946;
+    color: white;
+    padding: 15px 35px;
+    border-radius: 8px;
+    font-size: 18px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.apply-btn:hover {
+    background: #c62828;
+}
+
+.application {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    text-align: left;
+}
+
+.application h2 {
+    text-align: center;
+    color: #0B3D91;
+}
+
+.application form {
+    display: flex;
+    flex-direction: column;
+}
+
+.application label {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.application input,
+.application select,
+.application textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.application-fee {
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+}
+
+.application-fee h3 {
+    margin-bottom: 10px;
+}
+
+.application-fee p {
+    margin: 8px 0;
+}
+
+.submit-btn {
+    margin-top: 15px;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.thank-you-page {
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 40px 25px;
+    text-align: center;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.12);
+}
+
+.success-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.thank-you-page h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.thank-you-page h3 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.thank-you-page p {
+    line-height: 1.6;
+}
+
+.payment-notice {
+    margin: 25px 0;
+    padding: 20px;
+    border-radius: 10px;
+    background: #f7f7f7;
+}
+
+.payment-notice strong {
+    font-size: 22px;
+}
+
+.payment-btn,
+.agent-btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.payment-btn {
+    background: #e85b8a;
+    color: white;
+}
+
+.agent-btn {
+    color: #2454c6;
+}
+
+
+/* Payment Instructions / Thank You Page */
+.thank-you-page {
+    min-height: 500px;
+    padding: 60px 20px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.95);
+}
+
+.success-icon {
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+.thank-you-page h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #1d4ed8;
+}
+
+.thank-you-page p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+    max-width: 700px;
+    margin: 15px auto;
+}
+
+.fee-box {
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 30px;
+    background: #f8f9ff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+/* Payment Instructions / Thank You Page */
+.thank-you-page {
+    min-height: 500px;
+    padding: 60px 20px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.95);
+}
+
+.success-icon {
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+
+.thank-you-page h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #1d4ed8;
+}
+
+.thank-you-page p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+    max-width: 700px;
+    margin: 15px auto;
+}
+
+.fee-box {
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 30px;
+    background: #f8f9ff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.fee-box h3 {
+    font-size: 26px;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.fee-box strong {
+    color: #1d4ed8;
+}
+
+.apply-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 28px;
+    background: #e95b72;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.apply-btn:hover {
+    background: #d94760;
+    transform: translateY(-2px);
+}

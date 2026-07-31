@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Housing Application - Home Key Solutions USA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🏠 Home Key Solutions USA</h1>
+    <p>Your Trusted Housing Partner</p>
+</header>
+
+<section class="application">
+    <h2>Housing Application</h2>
+
+    <p>Please complete the application below.</p>
+
+    <form action="payment-instructions.html" method="GET">
+
+        <label>Full Name</label>
+        <input type="text" name="fullname" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" name="phone" required>
+
+        <label>Current City / State</label>
+        <input type="text" name="location" required>
+
+        <label>ZIP Code</label>
+        <input type="text" name="zipcode" required>
+
+        <label>Number of Adults</label>
+        <input type="number" name="adults" min="1" required>
+
+        <label>Number of Children</label>
+        <input type="number" name="children" min="0">
+
+        <label>Number of Pets</label>
+        <input type="number" name="pets" min="0">
+
+        <label>Current Employment Status</label>
+        <select name="employment" required>
+            <option value="">Select one</option>
+            <option>Employed</option>
+            <option>Self-employed</option>
+            <option>Unemployed</option>
+            <option>Retired</option>
+            <option>Student</option>
+        </select>
+
+        <label>Monthly Household Income</label>
+        <input type="number" name="income" min="0" required>
+
+        <label>Desired Housing Type</label>
+        <select name="housing" required>
+            <option value="">Select one</option>
+            <option>Rent-to-Own Home</option>
+            <option>Apartment</option>
+            <option>Affordable Housing</option>
+        </select>
+
+        <label>Preferred Move-in Date</label>
+        <input type="date" name="movein">
+
+        <label>Additional Information</label>
+        <textarea name="message" rows="5"></textarea>
+
+     <div class="application-fee">
+    <h3>Application Fee: $90</h3>
+
+    <p>
+        A $90 non-refundable application fee is required
+        when submitting this application.
+    </p>
+
+    <p>
+        Please review your information before submitting.
+    </p>
+
+    <button type="submit">Submit Application</button>
+</div>
+
+</form>
+    
+
+    </form>
+</section>
+
+</body>
+</html>
